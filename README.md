@@ -1,7 +1,7 @@
 # Gradus
 
-Live demo: https://rolfyildirim--gradus.modal.run (the first request after a quiet spell wakes the GPU, about
-110 s)
+Live demo: offline since December 2026. The video below shows it running, and the model and the demo code
+are here to run it yourself (see [docs/DEMO.md](docs/DEMO.md)).
 
 Video (2:35): https://youtu.be/h3V7mkQGKT8
 

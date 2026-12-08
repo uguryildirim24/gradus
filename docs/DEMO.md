@@ -2,7 +2,7 @@
 
 ## For judges
 
-Live demo: https://rolfyildirim--gradus.modal.run
+Live demo: offline since December 2026 (it was at https://rolfyildirim--gradus.modal.run). Deploy your own with the steps below.
 
 1. Open the link. The first request after a quiet spell wakes the GPU (about 110 s); the page says so while it
    waits.
